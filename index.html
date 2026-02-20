@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessing & Grace - Christening Invitation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="invitation-container">
+        <!-- Animated Background -->
+        <div class="background-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+
+        <!-- Custom Cursor -->
+        <div class="custom-cursor"></div>
+
+        <!-- Main Invitation Card -->
+        <div class="invitation-card">
+            <div class="card-header">
+                <div class="baby-icon">
+                    <i class="fas fa-cross"></i>
+                </div>
+                <h1 class="invitation-title">Christening For our Little Nikairo Miel</h1>
+                <div class="subtitle">A sacred celebration of faith and love</div>
+            </div>
+
+            <div class="card-body">
+                <div class="photo-gallery">
+                    <div class="photo-frame main-photo">
+                        <img src="New folder/kairo.jpg" alt="Christening ceremony" class="gallery-img">
+                        <div class="photo-caption">A blessed beginning</div>
+                    </div>
+                    <div class="photo-gallery-small">
+                        <div class="photo-frame">
+                            <img src="New folder/kairo2.jpg" alt="Cross and candle" class="gallery-img">
+                        </div>
+                        <div class="photo-frame">
+                            <img src="New folder/kairo5.jpg" alt="Holy water" class="gallery-img">
+                        </div>
+                        <div class="photo-frame">
+                            <img src="New folder/kairo3.jpg" alt="Baptismal font" class="gallery-img">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-details">
+                    <div class="detail-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <h3>Date</h3>
+                            <p>March 15, 2024</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Time</h3>
+                            <p>2:00 PM - 5:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Dagupan City</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="message-section">
+                    <p class="personal-message">
+                        Join us as we celebrate the sacred christening of our beloved child. 
+                        We gather in faith to welcome this precious soul into God's loving embrace, 
+                        surrounded by the blessing of family and friends.
+                    </p>
+                </div>
+            </div>
+
+            <!-- RSVP Section -->
+            <div class="rsvp-section">
+                <h2>RSVP</h2>
+                <form id="rsvp-form" class="rsvp-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="attending">Will you attend?</label>
+                        <select id="attending" name="attending" required>
+                            <option value="">Please select</option>
+                            <option value="yes">Yes, I'll be there!</option>
+                            <option value="no">Sorry, can't make it</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" min="1" max="4" value="1">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Special Message (Optional)</label>
+                        <textarea id="message" name="message" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="rsvp-btn">
+                        <span>Send RSVP</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Success Message -->
+        <div id="success-message" class="success-message hidden">
+            <div class="success-content">
+                <i class="fas fa-check-circle"></i>
+                <h3>Thank You!</h3>
+                <p>Your RSVP has been received. We can't wait to celebrate with you!</p>
+                <button onclick="closeSuccessMessage()" class="close-btn">Close</button>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="floating-elements">
+            <div class="floating-element element-1">✝️</div>
+            <div class="floating-element element-2">🕊️</div>
+            <div class="floating-element element-3">⛪</div>
+            <div class="floating-element element-4">🙏</div>
+            <div class="floating-element element-5">💒</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
